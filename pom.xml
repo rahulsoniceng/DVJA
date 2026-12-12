@@ -9,8 +9,8 @@
     <name>dvja</name>
 
     <properties>
-        <struts2.version>6.8.0</struts2.version>
-        <log4j2.version>2.25.4</log4j2.version>
+        <struts2.version>7.5.0</struts2.version>
+        <log4j2.version>2.25.5</log4j2.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <spring.version>3.0.5.RELEASE</spring.version>
     </properties>
